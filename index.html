@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aleksandr Melnik</title>
+  <meta name="description" content="Aleksandr Melnik — QA Specialist, Actor, Explorer. Writing a children's book, dreaming of creating a clothing brand, passionate about theater and travel.">
+  <meta property="og:title" content="Aleksandr Melnik">
+  <meta property="og:description" content="QA Specialist at Yandex Music, Actor, passionate about accessibility, theater, music, and personal creativity.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sashamelnik.uk">
+  <meta property="og:image" content="https://sashamelnik.uk/preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aleksandr Melnik">
+  <meta name="twitter:description" content="QA Specialist at Yandex Music, Actor, passionate about accessibility, theater, music, and personal creativity.">
+  <meta name="twitter:image" content="https://sashamelnik.uk/preview.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      background: #ffffff;
+      font-family: 'Share Tech Mono', monospace;
+      color: #111;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      text-align: left;
+      animation: fadeIn 1.5s ease;
+      overflow-y: auto;
+    }
+    nav {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #111;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.3s;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: #555;
+      left: 0;
+      bottom: -5px;
+      transition: width 0.3s;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    nav a:hover {
+      color: #555;
+    }
+    h1 {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 3rem;
+      margin: 60px 0 1rem 0;
+      letter-spacing: 2px;
+    }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #555;
+      margin: 0 0 2rem 0;
+    }
+    p {
+      max-width: 600px;
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 1rem;
+      padding: 0;
+    }
+    .lang-switcher {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 0.9rem;
+    }
+    .lang-switcher a {
+      margin-left: 10px;
+      text-decoration: none;
+      color: #111;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switcher a:hover {
+      color: #555;
+    }
+    .links-toggle {
+      margin-top: 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: #111;
+    }
+    .links-toggle:hover {
+      text-decoration: underline;
+      color: #555;
+    }
+    .links-section {
+      margin-top: 10px;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .links-section a {
+      text-decoration: none;
+      color: #111;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .links-section a:hover {
+      text-decoration: underline;
+      color: #555;
+    }
+    .position {
+      margin-top: 20px;
+      font-size: 1rem;
+      color: #333;
+      font-weight: 600;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="https://t.me/sashamelnik" target="_blank">Telegram</a>
+    <a href="https://facebook.com/melnikalex" target="_blank">Facebook</a>
+    <a href="https://instagram.com/meelnik" target="_blank">Instagram</a>
+    <a href="https://www.youtube.com/meelnik" target="_blank">YouTube</a>
+  </nav>
+  <div class="lang-switcher">
+    <a onclick="switchLang('en')">EN</a> | <a onclick="switchLang('ru')">RU</a>
+  </div>
+  <h1>Aleksandr Melnik</h1>
+  <h2 id="subtitle">QA Specialist, Actor, Explorer.</h2>
+  <p id="description">Hi! I'm Sasha. I build QA processes at Yandex Music, focusing on accessibility and inclusivity. I'm currently writing a children's book and dreaming of launching my own clothing brand. I love playing drums and keyboards, and stepping into a theater fills me with pure euphoria. Traveling inspires me, even if not as often as I'd like. Also, I'm a huge fan of Bulgakov.</p>
+
+  <div class="position" id="positionText">
+    My position:<br>
+    Freedom. Competition. Individuality.<br>
+    Art first. Beauty leads ethics.
+  </div>
+
+  <div class="links-toggle" onclick="toggleLinks()">➤ More about me</div>
+  <div class="links-section" id="linksSection">
+    <a href="https://music.yandex.ru/album/23448290/track/108963453" target="_blank">🎤 Podcast: Багрепорт</a>
+    <a href="https://music.yandex.ru/album/33577628/track/133926911" target="_blank">🎧 Podcast: Цифровая доступность</a>
+    <a href="https://actbox.ru/pay_zoika/" target="_blank">🎭 Performance: Зойкина квартира</a>
+    <p>💼 I currently work at <strong>ya.ru</strong>.</p>
+  </div>
+
+  <script>
+    function switchLang(lang) {
+      if (lang === 'ru') {
+        document.getElementById('subtitle').innerText = 'Актёр, QA-специалист, Исследователь.';
+        document.getElementById('description').innerText = 'Привет! Я Саша. Я строю QA-процессы в Яндекс Музыке с акцентом на доступность и инклюзивность. Сейчас пишу детскую книгу и мечтаю создать свой бренд одежды. Люблю играть на ударных и клавишных. При попадании в театр испытываю ничем не объяснимую эйфорию. Путешествия вдохновляют меня, хотя получается реже, чем хотелось бы. И да, я обожаю Булгакова.';
+        document.getElementById('positionText').innerHTML = 'Моя позиция:<br>Свобода. Конкуренция. Индивидуальность.<br>Искусство прежде всего. Эстетика – мать этики.';
+      } else {
+        document.getElementById('subtitle').innerText = 'Actor, QA Specialist, Explorer.';
+        document.getElementById('description').innerText = "Hi! I'm Sasha. I build QA processes at Yandex Music, focusing on accessibility and inclusivity. I'm currently writing a children's book and dreaming of launching my own clothing brand. I love playing drums and keyboards, and stepping into a theater fills me with pure euphoria. Traveling inspires me, even if not as often as I'd like. Also, I'm a huge fan of Bulgakov.";
+        document.getElementById('positionText').innerHTML = 'My position:<br>Freedom. Competition. Individuality.<br>Art first. Beauty leads ethics.';
+      }
+    }
+
+    function toggleLinks() {
+      const section = document.getElementById('linksSection');
+      if (section.style.display === 'flex') {
+        section.style.display = 'none';
+      } else {
+        section.style.display = 'flex';
+      }
+    }
+  </script>
+</body>
+</html>
+
